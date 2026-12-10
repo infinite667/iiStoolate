@@ -421,8 +421,6 @@ Users are responsible for obtaining appropriate authorization and ensuring compl
 
 **Developed by Murat Mehmeti | infinite667**
 
-*Research the weakness. Understand the impact. Strengthen the defense.*
-
 [![GitHub](https://img.shields.io/badge/Follow-infinite667-black?style=for-the-badge&logo=github)](https://github.com/infinite667)
 
 ⭐ Star this repository if you find the research useful.
