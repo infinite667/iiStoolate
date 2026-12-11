@@ -1,47 +1,63 @@
-# ⚡ iiStoolate — IIS Hell on Earth
-
-> An IIS and ASP.NET security-research project examining request handling and reported execution behavior.
+# iiStoolate — IIS Hell on Earth
 
 <div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-lightgrey.svg)](https://www.microsoft.com/windows)
-[![Target](https://img.shields.io/badge/Target-Microsoft%20IIS-blue.svg)](https://www.iis.net/)
-![Framework](https://img.shields.io/badge/Framework-ASP.NET-purple.svg)
-![Type](https://img.shields.io/badge/Type-Remote%20Code%20Execution-red.svg)
-![Research](https://img.shields.io/badge/Research-Security-orange.svg)
-![Dependencies](https://img.shields.io/badge/Dependencies-Standard%20Library-green.svg)
-[![Author](https://img.shields.io/badge/Author-infinite667-black.svg)](https://github.com/infinite667)
+![Language: Python](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square) ![Target: Windows / IIS](https://img.shields.io/badge/Target-Windows%20%2F%20IIS-0078D6?style=flat-square) ![Project: Vulnerability Research](https://img.shields.io/badge/Project-Vulnerability%20Research-5B6CFF?style=flat-square)
 
-*Independent security research into potential remote code execution involving Microsoft IIS, ASP.NET Framework and legacy Windows request handling.*
+*An IIS and ASP.NET security-research project examining request handling and reported execution behavior.*
 
-**Developed by Murat Mehmeti — infinite667**
+**Developed by [Murat Mehmeti — infinite667](https://github.com/infinite667)**
 
 </div>
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
-- [Overview](#-overview)
-- [Vulnerability Details](#-vulnerability-details)
-- [Research Architecture](#-research-architecture)
-- [Features](#-features)
-- [Affected Environments](#-affected-environments)
-- [Prerequisites](#-prerequisites)
-- [Research Methodology](#-research-methodology)
-- [Security Impact](#-security-impact)
-- [Attack Surface](#-attack-surface)
-- [Limitations](#-limitations)
-- [Detection and Monitoring](#-detection-and-monitoring)
-- [Mitigation](#-mitigation)
-- [Researcher](#-researcher)
-- [Responsible Disclosure](#-responsible-disclosure)
-- [Disclaimer](#-disclaimer)
+- [Overview](#overview)
+- [Vulnerability Details](#vulnerability-details)
+- [Research Architecture](#research-architecture)
+  - [HTTP Request Processing](#http-request-processing)
+  - [Windows Component Store](#windows-component-store)
+  - [ASP.NET Framework](#aspnet-framework)
+  - [Execution Context](#execution-context)
+  - [Architectural Overview](#architectural-overview)
+- [Features](#features)
+- [Affected Environments](#affected-environments)
+- [Prerequisites](#prerequisites)
+  - [Dependencies](#dependencies)
+- [Research Methodology](#research-methodology)
+  - [Research Evidence](#research-evidence)
+- [Security Impact](#security-impact)
+  - [CIA Triad](#cia-triad)
+  - [Severity Considerations](#severity-considerations)
+- [Attack Surface](#attack-surface)
+- [Limitations](#limitations)
+- [Detection and Monitoring](#detection-and-monitoring)
+  - [Potential Indicators](#potential-indicators)
+  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
+- [Mitigation](#mitigation)
+  - [Defense-in-Depth](#defense-in-depth)
+  - [Official Resources](#official-resources)
+- [Researcher](#researcher)
+  - [Murat Mehmeti](#murat-mehmeti)
+  - [Research Interests](#research-interests)
+- [Responsible Disclosure](#responsible-disclosure)
+- [Disclaimer](#disclaimer)
+- [Maintainer](#maintainer)
 
 ---
 
-## 🚀 Overview
+> An IIS and ASP.NET security-research project examining request handling and reported execution behavior.
+
+
+
+
+
+</div>
+
+
+## Overview
 
 **iiStoolate**, also known as **IIS Hell on Earth**, is a Python-based security research project investigating potential remote code execution within Microsoft Internet Information Services (IIS) environments utilizing ASP.NET Framework.
 
@@ -55,7 +71,7 @@ iiStoolate is implemented using the Python standard library without requiring ad
 
 ---
 
-## 🔍 Vulnerability Details
+## Vulnerability Details
 
 | Property | Description |
 |---|---|
@@ -81,29 +97,29 @@ The actual exploitability of an environment depends on its Windows build, instal
 
 ---
 
-## ⚙️ Research Architecture
+## Research Architecture
 
 iiStoolate examines several interconnected technologies within the Windows web application stack.
 
-### 🌐 HTTP Request Processing
+### HTTP Request Processing
 
 Windows HTTP request handling and IIS are responsible for receiving, interpreting and routing incoming web traffic.
 
 Inconsistent interpretation of request paths between application components can introduce unintended security boundaries.
 
-### 🧩 Windows Component Store
+### Windows Component Store
 
 The Windows Side-by-Side component store, commonly known as WinSxS, maintains Windows components and associated system resources.
 
 This research examines the security implications of legacy web administration components present within Windows environments.
 
-### 📝 ASP.NET Framework
+### ASP.NET Framework
 
 ASP.NET Framework supports dynamic server-side compilation and execution.
 
 The research investigates whether unexpected interactions between request handling and legacy ASP.NET resources can result in unintended execution behavior.
 
-### 🖥️ Execution Context
+### Execution Context
 
 Any successful unintended execution would operate subject to the permissions and restrictions associated with the affected server-side process.
 
@@ -122,7 +138,7 @@ The resulting privileges are dependent on the configuration of the IIS applicati
 
 ---
 
-## ✨ Features
+## Features
 
 The supplied research implementation contains the following capabilities:
 
@@ -143,7 +159,7 @@ Operational exploitation instructions and remote-shell deployment examples are i
 
 ---
 
-## 📦 Affected Environments
+## Affected Environments
 
 The project investigates Windows environments containing combinations of the following technologies:
 
@@ -165,7 +181,7 @@ Individual Windows Server releases, IIS versions and security update levels must
 
 ---
 
-## 📋 Prerequisites
+## Prerequisites
 
 A responsible research environment should include:
 
@@ -185,7 +201,7 @@ No external Python package requirements are declared in the supplied implementat
 
 ---
 
-## 🧪 Research Methodology
+## Research Methodology
 
 The research is organized around the following security assessment objectives.
 
@@ -218,7 +234,7 @@ Research conclusions should distinguish confirmed observations from theoretical 
 
 ---
 
-## 💥 Security Impact
+## Security Impact
 
 If unintended remote code execution is confirmed, the potential consequences may include:
 
@@ -250,7 +266,7 @@ A formal severity rating requires independently verified exploitability and envi
 
 ---
 
-## 🎯 Attack Surface
+## Attack Surface
 
 This research highlights several security-sensitive areas within Windows web server environments:
 
@@ -268,7 +284,7 @@ The interaction between individually trusted system components can introduce une
 
 ---
 
-## 🚧 Limitations
+## Limitations
 
 The following limitations should be considered when interpreting this research:
 
@@ -284,7 +300,7 @@ The following limitations should be considered when interpreting this research:
 
 ---
 
-## 🛡️ Detection and Monitoring
+## Detection and Monitoring
 
 Security teams should monitor IIS-hosted environments for unexpected application behavior and abnormal process execution.
 
@@ -318,7 +334,7 @@ Indicators should be correlated with established application behavior to reduce 
 
 ---
 
-## 🔐 Mitigation
+## Mitigation
 
 Organizations operating Microsoft IIS infrastructure should consider the following defensive measures:
 
@@ -356,7 +372,7 @@ Organizations operating Microsoft IIS infrastructure should consider the followi
 
 ---
 
-## 👨‍💻 Researcher
+## Researcher
 
 <div align="center">
 
@@ -384,7 +400,7 @@ iiStoolate is a security research project developed by Murat Mehmeti to investig
 
 ---
 
-## 📢 Responsible Disclosure
+## Responsible Disclosure
 
 The purpose of this project is to advance security awareness and improve understanding of potential vulnerabilities involving Microsoft IIS and associated Windows technologies.
 
@@ -396,7 +412,7 @@ Security findings involving Microsoft products may be submitted through the [Mic
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is intended strictly for:
 
@@ -417,7 +433,6 @@ Users are responsible for obtaining appropriate authorization and ensuring compl
 
 <div align="center">
 
-# iiStoolate
 
 **IIS Hell on Earth**
 
@@ -428,3 +443,7 @@ Users are responsible for obtaining appropriate authorization and ensuring compl
 ⭐ Star this repository if you find the research useful.
 
 </div>
+
+## Maintainer
+
+Murat Mehmeti — [infinite667](https://github.com/infinite667).
