@@ -1,4 +1,4 @@
-# iiStoolate — IIS Hell on Earth
+<h1 align="center">iiStoolate — IIS Hell on Earth</h1>
 
 <div align="center">
 
