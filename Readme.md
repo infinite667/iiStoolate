@@ -17,45 +17,26 @@
 - [Overview](#overview)
 - [Vulnerability Details](#vulnerability-details)
 - [Research Architecture](#research-architecture)
-  - [HTTP Request Processing](#http-request-processing)
-  - [Windows Component Store](#windows-component-store)
-  - [ASP.NET Framework](#aspnet-framework)
-  - [Execution Context](#execution-context)
-  - [Architectural Overview](#architectural-overview)
 - [Features](#features)
 - [Affected Environments](#affected-environments)
 - [Prerequisites](#prerequisites)
-  - [Dependencies](#dependencies)
 - [Research Methodology](#research-methodology)
-  - [Research Evidence](#research-evidence)
 - [Security Impact](#security-impact)
-  - [CIA Triad](#cia-triad)
-  - [Severity Considerations](#severity-considerations)
 - [Attack Surface](#attack-surface)
 - [Limitations](#limitations)
 - [Detection and Monitoring](#detection-and-monitoring)
-  - [Potential Indicators](#potential-indicators)
-  - [Recommended Monitoring Sources](#recommended-monitoring-sources)
 - [Mitigation](#mitigation)
-  - [Defense-in-Depth](#defense-in-depth)
-  - [Official Resources](#official-resources)
-- [Researcher](#researcher)
-  - [Murat Mehmeti](#murat-mehmeti)
-  - [Research Interests](#research-interests)
 - [Responsible Disclosure](#responsible-disclosure)
 - [Disclaimer](#disclaimer)
-- [Maintainer](#maintainer)
+- [Researcher](#researcher)
+
+---
 
 ---
 
 > An IIS and ASP.NET security-research project examining request handling and reported execution behavior.
 
-
-
-
-
 </div>
-
 
 ## Overview
 
@@ -372,34 +353,6 @@ Organizations operating Microsoft IIS infrastructure should consider the followi
 
 ---
 
-## Researcher
-
-<div align="center">
-
-### Murat Mehmeti
-
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
-
-</div>
-
-iiStoolate is a security research project developed by Murat Mehmeti to investigate security weaknesses, application trust boundaries and potential execution risks within Windows web server environments.
-
-### Research Interests
-
-- Vulnerability Research
-- Web Application Security
-- Windows Security
-- Penetration Testing
-- Remote Code Execution Analysis
-- Enterprise Infrastructure Security
-- Threat Detection
-- Security Engineering
-- Defensive Security
-
----
-
 ## Responsible Disclosure
 
 The purpose of this project is to advance security awareness and improve understanding of potential vulnerabilities involving Microsoft IIS and associated Windows technologies.
@@ -429,21 +382,32 @@ The developer does not authorize or encourage malicious use of this research.
 
 Users are responsible for obtaining appropriate authorization and ensuring compliance with applicable laws and regulations.
 
----
+## Researcher
 
 <div align="center">
 
+### Murat Mehmeti
 
-**IIS Hell on Earth**
-
-**Developed by Murat Mehmeti | infinite667**
-
-[![GitHub](https://img.shields.io/badge/Follow-infinite667-black?style=for-the-badge&logo=github)](https://github.com/infinite667)
-
-⭐ Star this repository if you find the research useful.
+**Cybersecurity Research | Penetration Testing | IT Security**
 
 </div>
 
-## Maintainer
+iiStoolate is a security research project developed by Murat Mehmeti to investigate security weaknesses, application trust boundaries and potential execution risks within Windows web server environments.
 
-Murat Mehmeti — [infinite667](https://github.com/infinite667).
+### Research Interests
+
+- Vulnerability Research
+- Web Application Security
+- Windows Security
+- Penetration Testing
+- Remote Code Execution Analysis
+- Enterprise Infrastructure Security
+- Threat Detection
+- Security Engineering
+- Defensive Security
+
+---
+
+**IIS Hell on Earth**
+
+[![GitHub](https://img.shields.io/badge/GitHub-infinite667-181717?style=for-the-badge&logo=github)](https://github.com/infinite667)
