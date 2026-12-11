@@ -388,29 +388,7 @@ Users are responsible for obtaining appropriate authorization and ensuring compl
 
 ### Murat Mehmeti
 
-**Cybersecurity Research | Penetration Testing | IT Security**
-
-</div>
-
-iiStoolate is a security research project developed by Murat Mehmeti to investigate security weaknesses, application trust boundaries and potential execution risks within Windows web server environments.
-
-### Research Interests
-
-- Vulnerability Research
-- Web Application Security
-- Windows Security
-- Penetration Testing
-- Remote Code Execution Analysis
-- Enterprise Infrastructure Security
-- Threat Detection
-- Security Engineering
-- Defensive Security
-
----
-
-**IIS Hell on Earth**
-
-<div align="center">
+**Cybersecurity Research | Penetration Testing | IT & Security**
 
 [![GitHub](https://img.shields.io/badge/GITHUB-INFINITE667-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=555555)](https://github.com/infinite667)
 
