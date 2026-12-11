@@ -1,5 +1,7 @@
 # ⚡ iiStoolate — IIS Hell on Earth
 
+> An IIS and ASP.NET security-research project examining request handling and reported execution behavior.
+
 <div align="center">
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
